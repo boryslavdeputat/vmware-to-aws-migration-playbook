@@ -1,0 +1,7 @@
+# VMware to AWS - Full Company Migration Playbook
+> Company-grade VMware to AWS migration playbook by Boryslav Deputat.
+
+- GitHub: https://github.com/boryslavdeputat/vmware-to-aws-migration-playbook
+- Author: Boryslav Deputat · info@boryslavdeputat.com · https://boryslavdeputat.com/
+- Profile llms: https://boryslavdeputat.github.io/boryslavdeputat/llms.txt · Site llms: https://boryslavdeputat.com/llms.txt
+- Includes: RACI, AWS contacts, AD/DC, tunnels, agents, sysadmin/devops/network runbooks, cost model, scripts

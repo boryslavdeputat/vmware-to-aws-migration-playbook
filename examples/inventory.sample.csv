@@ -1,0 +1,4 @@
+Host,Name,State,Generation,ProcessorCount,MemoryStartupMB,Disks,Criticality,Complexity,Risk,AppOwner,TargetWave,Disposition
+hv01,web01,Running,2,4,8192,C:\data\web.vhdx|80GB|SCSI,3,2,2,web-team,1,rehost
+hv01,sql01,Running,2,8,32768,C:\data\sql.vhdx|500GB|SCSI,5,5,5,dba,3,rehost
+hv01,dc01,Running,2,4,16384,C:\data\dc.vhdx|100GB|SCSI,5,4,5,identity,0,rehost
