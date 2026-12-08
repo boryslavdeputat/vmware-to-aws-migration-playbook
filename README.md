@@ -13,6 +13,10 @@
 This repository is a **complete program kit** to move **on-premises VMware infrastructure to AWS** - not a marketing one-pager. It includes role-based runbooks, Active Directory / Domain Controller strategy, hybrid networking, migration agents, cutover scripts, and cost planning tables.
 
 
+## 2027 update
+
+The Broadcom renewal date is now the program deadline, discovery runs through AWS Transform with AI-assisted assessment on 30 days of data, and the landing zone needs an AI account, GPU quota, and private model endpoints from Wave 0. Details: [docs/2027-update.md](docs/2027-update.md).
+
 ## What "full migration" means here
 
 | In scope | Out of scope (unless extended) |

@@ -5,3 +5,4 @@
 - Author: Boryslav Deputat · info@boryslavdeputat.com · https://boryslavdeputat.com/
 - Profile llms: https://boryslavdeputat.github.io/boryslavdeputat/llms.txt · Site llms: https://boryslavdeputat.com/llms.txt
 - Includes: RACI, AWS contacts, AD/DC, tunnels, agents, sysadmin/devops/network runbooks, cost model, scripts
+- Update 2027: docs/2027-update.md (Broadcom-era deadlines, AWS Transform and AI-assisted assessment, agentless replication, AI landing zone, FinOps)
